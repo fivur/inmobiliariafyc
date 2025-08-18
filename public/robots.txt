@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://fccobranzaseinmobiliaria-sas.com/sitemap.xml
+
+# Disallow admin areas
+Disallow: /admin/
+Disallow: /login
+Disallow: /register
+
+# Allow important pages
+Allow: /propiedades-venta
+Allow: /propiedades-arriendo
+Allow: /propiedades/
+Allow: /nosotros
+Allow: /servicios
+Allow: /cobranza
+Allow: /contacto
